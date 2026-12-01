@@ -14,7 +14,7 @@ alert(num + 1)
 str = '321321321'
 alert(str + 1)
 
-firstName = 'Sharon'
+firstName = 'Sharojrzu'
 lastName = 'Cohen'
 
 // 3. booleans:
