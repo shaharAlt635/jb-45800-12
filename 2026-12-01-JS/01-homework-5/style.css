@@ -70,3 +70,16 @@ footer {
     height: 80px;
 }
 
+#contactus {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 1fr 2fr 1fr;
+}
+
+#contactus > * {
+    border: 1px dashed blue;
+    padding: 20px;
+    margin: 10px;
+}
+
+
