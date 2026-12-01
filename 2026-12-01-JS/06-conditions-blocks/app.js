@@ -6,4 +6,6 @@ isAdult = age >= 18
 if (isAdult) { 
     alert('welcome inside')
     alert('heres a voucher for your first drink') 
-} else alert('go home kid')
+} else {
+    alert('go home kid')
+}

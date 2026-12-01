@@ -1,12 +1,8 @@
-// get two numbers from the user
-// if the 1st one is bigger, alert that number1 is bigger
-// if the 2nd one is bigger, alert that number2 is bigger
-// if they are equal, alert that they are equal
-
-number1 = +prompt('enter a number')
-number2 = +prompt('enter another number')
-
-if (number1 > number2) alert('number1 is bigger')
-else if (number2 > number1) alert('number2 is bigger')
-else alert('equality!!!')
-
+// prompt for a grade
+// any grade 60 or above passes
+// alert if the grade passes or not
+// however...
+// grades that are greater than 100 are invalid
+// grades that are lower than 0 are invalid
+// so make sure to alert also for invalid grades
+// possible outputs: pass | fail | invalid
