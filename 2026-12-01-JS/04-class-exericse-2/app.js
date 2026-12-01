@@ -8,3 +8,16 @@ yoav@gmail.com
 055-555-5555
 
 */
+
+firstName = prompt('enter your first name')
+lastName = prompt('enter your last name')
+email = prompt('enter your email')
+phone = prompt('enter your phone')
+
+card = `
+${firstName} ${lastName}
+${email}
+${phone}
+`
+
+alert(card)
