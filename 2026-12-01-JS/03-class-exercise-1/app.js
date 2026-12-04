@@ -11,3 +11,4 @@ num = +prompt('enter a number')
 result = num * num
 
 alert(result)
+
