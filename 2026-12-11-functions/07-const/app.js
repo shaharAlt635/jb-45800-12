@@ -61,5 +61,8 @@ console.log(student)
 student.name.first = 'Isarelit'
 console.log(student)
 
+student.phone = '055-555-5555'
+console.log(student)
+
 // in arrays and objects, the const proptects only from re-assignment
 // to the var itself. it ALLOWS re-assignment to items and properties within
