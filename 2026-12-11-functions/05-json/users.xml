@@ -1,0 +1,30 @@
+<users>
+    <user>
+        <id>1</id>
+        <name>Alice</name>
+        <following>
+            <id>25</id>
+            <id>46</id>
+            <id>106</id>
+        </following>
+    </user>
+    <user>
+        <id>2</id>
+        <name>Bob</name>
+        <following>
+            <id>78</id>
+            <id>46</id>
+            <id>25</id>
+        </following>
+    </user>
+    <user>
+    <id>2</id>
+        <name>Diana</name>
+        <following>
+            <id>25</id>
+            <id>106</id>
+            <id>79</id>
+            <id>1</id>
+        </following>
+    </user>
+</users>
