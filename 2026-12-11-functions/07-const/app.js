@@ -15,7 +15,7 @@ const age = +prompt('enter your age')
 console.log(`your age is ${age}`)
 
 const users = ['bob', 'diana', 'alice']
-for (user of users) {
+for (const user of users) {
     console.log(user)
 }
 console.log(users)
@@ -23,7 +23,7 @@ console.log(users)
 // JavaScript will now not allow this:
 // users = 3 + 5
 console.log(users)
-for (user of users) {
+for (const user of users) {
     console.log(user)
 }
 
