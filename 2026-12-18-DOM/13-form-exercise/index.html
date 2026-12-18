@@ -10,19 +10,19 @@
 </head>
 <body>
 
-    <form id="new-user-form" onsubmit="addUser(event)" class="my-form">
-        <input id="first-name" placeholder="first name" />
+    <form id="new-article-form" onsubmit="addArticle(event)" class="my-form">
+        <input id="reporter-name" placeholder="reporter name" />
         <br />
-        <input id="last-name" placeholder="last name" />
+        <select id="category">
+            <option disabled selected value="">please select category...</option>
+            <option value="News">News</option>
+            <option value="Sports">Sports</option>
+            <option value="Fashion">Fashion</option>
+        </select>
+        <textarea placeholder="your article here..." id="article"></textarea>
         <br />
-        <input id="email" placeholder="email" />
-        <br />
-        <!-- it is wrong to attach the javascript
-        to an onclick on a button inside a form
-        because a form can be submitted in other
-        ways as well -->
-        <!-- <button onclick="addUser()">Add User</button> -->
-        <button>Add User</button>
+        
+        <button>Add Article</button>
         <input type="reset" value="Reset">
     </form>
 
@@ -30,22 +30,12 @@
     <table class="beatiful-table">
         <thead>
             <tr>
-                <th>first name</th>
-                <th>last name</th>
-                <th>email</th>
+                <th>reporter</th>
+                <th>category</th>
+                <th>article</th>
             </tr>
         </thead>
-        <tbody id="users-table">
-            <tr>
-                <td>yossi</td>
-                <td>cohen</td>
-                <td>yossi@gmail.com</td>
-            </tr>
-            <tr>
-                <td>eli</td>
-                <td>katz</td>
-                <td>eli@gmail.com</td>
-            </tr>
+        <tbody id="articles-table">
         </tbody>
     </table>
 

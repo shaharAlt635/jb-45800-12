@@ -1,24 +1,20 @@
-function addUser(event) {
-    // this tells the browser, not to act
-    // in the default way, in this case, the browser
-    // will submit the form to the server, and we want
-    // to prevent it.
+function addArticle(event) {
     event.preventDefault()
 
-    const firstName = document.getElementById('first-name').value
-    const lastName = document.getElementById('last-name').value
-    const email = document.getElementById('email').value
+    const reporterName = document.getElementById('reporter-name').value
+    const category = document.getElementById('category').value
+    const article = document.getElementById('article').value
 
-    const usersTable = document.getElementById('users-table')
+    const articlesTable = document.getElementById('articles-table')
 
-    usersTable.innerHTML += `
+    articlesTable.innerHTML += `
         <tr>
-            <td>${firstName}</td>
-            <td>${lastName}</td>
-            <td>${email}</td>
+            <td>${reporterName}</td>
+            <td>${category}</td>
+            <td>${article}</td>
         </tr>
     `
 
-    document.getElementById('new-user-form').reset()
+    document.getElementById('new-article-form').reset()
 
 }
