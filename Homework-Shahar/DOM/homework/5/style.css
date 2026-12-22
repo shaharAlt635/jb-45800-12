@@ -1,0 +1,37 @@
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 300px;
+}
+
+form input,
+form textarea {
+	width: 100%;
+	padding: 10px;
+	box-sizing: border-box;
+}
+form button {
+	padding: 10px 20px;
+	cursor: pointer;
+}
+
+form div {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+form #errorSpan {
+	display: none;
+	font-family: Arial, sans-serif;
+	background-color: #f8d7da;
+	color: #721c24;
+	padding: 5px;
+	border: 1px solid #f5c6cb;
+	border-radius: 3px;
+	text-align: center;
+	text-transform: uppercase;
+	font-weight: bold;
+	font-size: 12px;
+}

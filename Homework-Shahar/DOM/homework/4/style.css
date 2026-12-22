@@ -1,0 +1,17 @@
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 300px;
+}
+
+form input,
+form textarea {
+	width: 100%;
+	padding: 10px;
+	box-sizing: border-box;
+}
+form button {
+	padding: 10px 20px;
+	cursor: pointer;
+}
