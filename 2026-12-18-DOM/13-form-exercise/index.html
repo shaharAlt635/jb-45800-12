@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <form id="new-article-form" onsubmit="addArticle(event)" class="my-form">
+        <input id="reporter-name" placeholder="reporter name" />
+        <br />
+        <select id="category">
+            <option disabled selected value="">please select category...</option>
+            <option value="News">News</option>
+            <option value="Sports">Sports</option>
+            <option value="Fashion">Fashion</option>
+        </select>
+        <textarea placeholder="your article here..." id="article"></textarea>
+        <br />
+        
+        <button>Add Article</button>
+        <input type="reset" value="Reset">
+    </form>
+
+
+    <table class="beatiful-table">
+        <thead>
+            <tr>
+                <th>reporter</th>
+                <th>category</th>
+                <th>article</th>
+            </tr>
+        </thead>
+        <tbody id="articles-table">
+        </tbody>
+    </table>
+
+</body>
+</html>

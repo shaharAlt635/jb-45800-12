@@ -1,0 +1,24 @@
+function addUser(event) {
+    // this tells the browser, not to act
+    // in the default way, in this case, the browser
+    // will submit the form to the server, and we want
+    // to prevent it.
+    event.preventDefault()
+
+    const firstName = document.getElementById('first-name').value
+    const lastName = document.getElementById('last-name').value
+    const email = document.getElementById('email').value
+
+    const usersTable = document.getElementById('users-table')
+
+    usersTable.innerHTML += `
+        <tr>
+            <td>${firstName}</td>
+            <td>${lastName}</td>
+            <td>${email}</td>
+        </tr>
+    `
+
+    document.getElementById('new-user-form').reset()
+
+}
