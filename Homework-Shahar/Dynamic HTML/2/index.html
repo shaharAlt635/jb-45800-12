@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<script src="app.js" defer></script>
+		<title>Grade Average Calculator</title>
+	</head>
+	<body>
+		<form onsubmit="addStudent(event)">
+			<label for="student-name">Student Name</label>
+			<input type="text" id="student-name" name="student-name" required />
+
+			<label for="student-lastName">Student Last Name</label>
+			<input type="text" id="student-lastName" name="student-lastName" required />
+
+			<label for="grade">Grade</label>
+			<input type="number" id="grade" min="0" max="100" name="grade" required />
+
+			<input type="submit" value="Calculate Average" />
+		</form>
+
+		<div id="average-result">
+			<ol id="average-student-list"></ol>
+			<p id="average-grade"></p>
+		</div>
+	</body>
+</html>
