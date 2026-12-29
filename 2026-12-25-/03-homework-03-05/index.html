@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <form id="new-animal-form" onsubmit="addAnimal(event)" class="my-form">
+        <input id="type" placeholder="animal type" required/>
+        <br />
+        <input id="name" placeholder="animal name" required/>
+        <br />
+        <input id="age" type="number" placeholder="animal age" required min="0"/>
+        <br />
+        <input id="pic" type="url" placeholder="url of your pic" required/>
+        <br />
+        <button>Add Animal</button>
+        <input type="reset" value="Reset">
+    </form>
+
+
+    <table class="beatiful-table">
+        <thead>
+            <tr>
+                <th>type</th>
+                <th>name</th>
+                <th>age</th>
+                <th>pic</th>
+                <th>actions</th>
+            </tr>
+        </thead>
+        <tbody id="animals-table">
+        </tbody>
+    </table>
+
+</body>
+</html>
